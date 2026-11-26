@@ -1,0 +1,13 @@
+Table S2. Locked hyperparameters and decision thresholds for the final XGBoost models.
+
+Final XGBoost configurations selected using only the development cohort. Hyperparameters were selected by cross-validated average precision, and classification thresholds were selected from development-set cross-validated predictions using Youden's J statistic. All configurations were locked before evaluation on the independent held-out test set.
+
+          Feature set  Development CV AP  Locked threshold  Trees  Maximum depth  Learning rate  Minimum child weight  Subsample  Column subsample  L1 regularization  L2 regularization
+       Metabolic only           0.366821             0.178    200              2           0.01                     5       0.85               1.0                1.0                1.0
+     Metabolic + Food           0.388262             0.190    400              2           0.01                     1       0.85               1.0                1.0               10.0
+Metabolic + Nutrients           0.364262             0.179    200              2           0.01                     5       0.85               1.0                1.0                1.0
+
+Notes:
+- Development CV AP denotes the best cross-validated average precision obtained during the final development-set hyperparameter search.
+- The independent held-out test set was not used for hyperparameter selection, threshold selection, or model selection.
+- All final models used XGBoost.

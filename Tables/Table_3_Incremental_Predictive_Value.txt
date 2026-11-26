@@ -1,0 +1,13 @@
+Table 3. Incremental predictive value of dietary variables on the independent held-out test set.
+
+Paired changes in discrimination after adding food or nutrient variables to the metabolic predictor set. Differences were calculated relative to the metabolic-only XGBoost model using predictions from the same participants in the independent held-out test set.
+
+                             Comparison         ΔROC-AUC (95% CI) ΔAverage precision (95% CI)
+     Metabolic + Food vs Metabolic only -0.010 (-0.030 to +0.010)   -0.004 (-0.057 to +0.046)
+Metabolic + Nutrients vs Metabolic only -0.004 (-0.014 to +0.005)   +0.002 (-0.024 to +0.030)
+
+Notes:
+- Positive differences indicate better discrimination than the metabolic-only model; negative differences indicate lower discrimination.
+- Confidence intervals were obtained using paired bootstrap resampling so that the same participants were sampled for both models in each comparison.
+- All 95% confidence intervals included zero, providing no clear evidence of incremental improvement in held-out discrimination from adding either food or nutrient variables.
+- Δ = paired difference; ROC-AUC = area under the receiver operating characteristic curve.

@@ -1,0 +1,14 @@
+Table S4. Development-set operating characteristics at the locked classification thresholds.
+
+Operating characteristics of the three final XGBoost models at classification thresholds selected exclusively from development-set cross-validated predictions. Thresholds were selected by maximizing Youden's J statistic and were subsequently locked before evaluation on the independent held-out test set.
+
+          Feature set Locked threshold Sensitivity Specificity   PPV   NPV    F1 Youden J
+       Metabolic only            0.178       0.647       0.683 0.315 0.896 0.424    0.330
+     Metabolic + Food            0.190       0.617       0.714 0.327 0.892 0.427    0.331
+Metabolic + Nutrients            0.179       0.638       0.692 0.318 0.895 0.424    0.330
+
+Notes:
+- All performance estimates in this table were obtained from development-set cross-validated predictions and should not be interpreted as independent test-set performance.
+- The locked thresholds were subsequently applied without modification to the independent held-out test set.
+- PPV = positive predictive value; NPV = negative predictive value.
+- Youden's J statistic is defined as sensitivity + specificity - 1.

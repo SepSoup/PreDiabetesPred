@@ -1,0 +1,4 @@
+Feature set,Brier score,Calibration intercept,Calibration slope
+Metabolic only,0.137,0.450,1.297
+Metabolic + Food,0.138,0.295,1.166
+Metabolic + Nutrients,0.137,0.499,1.331

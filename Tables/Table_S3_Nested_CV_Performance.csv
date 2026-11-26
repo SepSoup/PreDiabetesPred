@@ -1,0 +1,31 @@
+Feature set,Algorithm,"ROC-AUC, mean ± SD","Average precision, mean ± SD",Outer evaluations
+Metabolic only,Logistic regression,0.710 ± 0.027,0.382 ± 0.041,15
+Metabolic only,Random forest,0.703 ± 0.025,0.360 ± 0.032,15
+Metabolic only,XGBoost,0.709 ± 0.022,0.366 ± 0.036,15
+Metabolic only,Balanced random forest,0.706 ± 0.023,0.369 ± 0.036,15
+Metabolic only,EasyEnsemble,0.707 ± 0.025,0.365 ± 0.050,15
+Metabolic only,OverBoost,0.703 ± 0.027,0.356 ± 0.051,15
+Nutrients only,Logistic regression,0.501 ± 0.032,0.198 ± 0.019,15
+Nutrients only,Random forest,0.533 ± 0.037,0.214 ± 0.023,15
+Nutrients only,XGBoost,0.515 ± 0.032,0.209 ± 0.027,15
+Nutrients only,Balanced random forest,0.516 ± 0.040,0.212 ± 0.032,15
+Nutrients only,EasyEnsemble,0.525 ± 0.043,0.218 ± 0.030,15
+Nutrients only,OverBoost,0.497 ± 0.026,0.201 ± 0.024,15
+Food only,Logistic regression,0.538 ± 0.036,0.226 ± 0.034,15
+Food only,Random forest,0.538 ± 0.042,0.215 ± 0.026,15
+Food only,XGBoost,0.535 ± 0.041,0.210 ± 0.017,15
+Food only,Balanced random forest,0.542 ± 0.035,0.216 ± 0.022,15
+Food only,EasyEnsemble,0.519 ± 0.041,0.206 ± 0.021,15
+Food only,OverBoost,0.507 ± 0.033,0.196 ± 0.016,15
+Metabolic + Food,Logistic regression,0.686 ± 0.026,0.340 ± 0.051,15
+Metabolic + Food,Random forest,0.702 ± 0.025,0.370 ± 0.050,15
+Metabolic + Food,XGBoost,0.708 ± 0.025,0.375 ± 0.050,15
+Metabolic + Food,Balanced random forest,0.705 ± 0.022,0.371 ± 0.043,15
+Metabolic + Food,EasyEnsemble,0.704 ± 0.026,0.371 ± 0.056,15
+Metabolic + Food,OverBoost,0.700 ± 0.025,0.361 ± 0.054,15
+Metabolic + Nutrients,Logistic regression,0.691 ± 0.022,0.347 ± 0.038,15
+Metabolic + Nutrients,Random forest,0.698 ± 0.029,0.360 ± 0.042,15
+Metabolic + Nutrients,XGBoost,0.697 ± 0.031,0.358 ± 0.041,15
+Metabolic + Nutrients,Balanced random forest,0.703 ± 0.023,0.359 ± 0.040,15
+Metabolic + Nutrients,EasyEnsemble,0.703 ± 0.022,0.349 ± 0.047,15
+Metabolic + Nutrients,OverBoost,0.700 ± 0.030,0.350 ± 0.050,15

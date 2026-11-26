@@ -1,0 +1,23 @@
+Item,Final specification
+Analytical cohort,2219
+Final test size,444
+Final test IFG,82
+Final test non-IFG,362
+Primary algorithm,XGBoost
+Primary feature sets,Metabolic only; Metabolic + Food; Metabolic + Nutrients
+Hyperparameter selection metric,Average Precision
+Final threshold selection,Youden J on development cross-validated predictions
+Metabolic-only threshold,0.178
+Metabolic + Food threshold,0.190
+Metabolic + Nutrients threshold,0.179
+Primary discrimination metrics,ROC-AUC; Average Precision
+Classification metrics,Sensitivity; Specificity; PPV; NPV; F1
+Calibration metrics,Brier score; calibration intercept; calibration slope
+Clinical utility,Decision Curve Analysis / Net Benefit
+Incremental comparison,Paired differences with bootstrap 95% confidence intervals
+Interpretability,SHAP on held-out test set; raw/log-odds scale
+F3 used in final analysis,No
+Scaling comparison used as experimental factor,No
+SMOTE used in final analysis,No
+Final-test model selection performed,No
+Primary conclusion,Adding food or nutrient variables did not demonstrate clear incremental predictive improvement beyond metabolic variables on the independent test set.

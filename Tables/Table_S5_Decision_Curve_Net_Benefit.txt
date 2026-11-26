@@ -1,0 +1,16 @@
+Table S5. Net benefit of the final XGBoost models at selected decision thresholds on the independent held-out test set.
+
+Decision-curve net benefit for the metabolic-only, metabolic-plus-food, and metabolic-plus-nutrient XGBoost models at representative probability thresholds within the evaluated threshold range. Incremental net benefit was calculated relative to the metabolic-only model.
+
+Threshold Metabolic only Metabolic + Food ΔNB Food Metabolic + Nutrients ΔNB Nutrients
+     0.10         0.0973           0.0981  +0.0008                0.0943       -0.0030
+     0.15         0.0690           0.0734  +0.0044                0.0681       -0.0009
+     0.20         0.0490           0.0479  -0.0011                0.0490       +0.0000
+     0.25         0.0330           0.0285  -0.0045                0.0338       +0.0008
+     0.30         0.0312           0.0264  -0.0048                0.0302       -0.0010
+
+Notes:
+- ΔNB represents the difference in net benefit relative to the metabolic-only model at the same threshold.
+- Positive ΔNB indicates greater net benefit than the metabolic-only model, whereas negative ΔNB indicates lower net benefit.
+- The displayed thresholds are representative points from the evaluated 0.05 to 0.40 range and should not be interpreted as externally established clinical decision thresholds.
+- Across the complete evaluated range, neither dietary-augmented model consistently provided greater net benefit than the metabolic-only model.

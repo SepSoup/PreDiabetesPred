@@ -1,0 +1,13 @@
+Table S1. Calibration performance of the final XGBoost models on the independent held-out test set.
+
+Calibration characteristics of the three locked XGBoost models evaluated on the independent held-out test set. Calibration-in-the-large was summarized by the calibration intercept, calibration slope described agreement between predicted and observed risks across the prediction range, and the Brier score summarized overall probabilistic prediction error.
+
+          Feature set Brier score Calibration intercept Calibration slope
+       Metabolic only       0.137                 0.450             1.297
+     Metabolic + Food       0.138                 0.295             1.166
+Metabolic + Nutrients       0.137                 0.499             1.331
+
+Notes:
+- For calibration intercept and slope, ideal values are 0 and 1, respectively.
+- Lower Brier scores indicate lower mean squared probability prediction error.
+- Calibration estimates should be interpreted together with the calibration curves rather than as evidence of perfect calibration.
